@@ -15,7 +15,7 @@ Second-year data student at **Mines de Paris** × **Albert School**.
 - **[AI News Radar](https://github.com/Osceti/ai-news-radar):** a daily digest of the AI stories people discuss most on Hacker News. A GitHub Action collects them every morning, Gemini labels each one with a theme and a one-line summary, and a [dashboard](https://osceti.github.io/ai-news-radar/) tracks which topics rise or fade. I evaluated the classifier on a held-out sample: 73% accuracy, and I document where it still gets things wrong.
 
 - **CV Committee:** can AI agents debate a CV and resist instructions hidden inside it? Team of four. I built CV reading (PDF, DOCX, TXT), blind anonymisation and the guard agent.
-- **[RAG evaluation](https://huggingface.co/spaces/Oscetti/rag-evaluation-dashboard):** my RAG system got 25/25 on its automatic checks, so I tested the test: error bars on every score, a paired test between configs (the "best" one only wins by one question, p = 1.00), and I read all 25 answers, which found 3 problems the checks missed. Each one became a new check. BM25, hybrid retrieval and the metrics are written from scratch. Built for the Albert School × Synchrone × Dataiku competition.
+- **[RAG evaluation](https://github.com/Osceti/rag-eval)** ([dashboard](https://huggingface.co/spaces/Oscetti/rag-evaluation-dashboard)): my RAG system got 25/25 on its automatic checks, so I tested the test: error bars on every score, a paired test between configs (the "best" one only wins by one question, p = 1.00), and I read all 25 answers, which found 3 problems the checks missed. Each one became a new check. BM25, hybrid retrieval and the metrics are written from scratch. Built for the Albert School × Synchrone × Dataiku competition.
 
 ## Mobile
 
